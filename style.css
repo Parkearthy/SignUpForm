@@ -1,6 +1,6 @@
 body {
   text-align: center;  
-  font-family: Arial, sans-serif;
+  font-family:sans-serif;
 background-color: lightgreen;
 }
 div {
@@ -11,6 +11,6 @@ div {
     background-color: green;
 }
 ul {
-    color: black;
+    color: darkgreen;
     padding: 15px;
 }
