@@ -1,0 +1,16 @@
+body {
+  text-align: center;   /* centers text */
+  font-family: Arial, sans-serif;
+background-color: lightgreen;
+}
+div {
+    margin-bottom: 15px;
+    background-color: orange;
+}
+.submit-btn {
+    background-color: green;
+}
+ul {
+    color: black;
+    padding: 15px;
+}
