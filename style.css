@@ -3,14 +3,22 @@ body {
   font-family:sans-serif;
 background-color: lightgreen;
 }
+
 div {
     margin-bottom: 15px;
     background-color: orange;
 }
+
 .submit-btn {
     background-color: green;
 }
+
 ul {
     color: darkgreen;
     padding: 15px;
+}
+
+#age {
+font-size: larger;
+
 }
